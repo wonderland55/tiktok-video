@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Batch Video Generator</title>
+    <link rel="stylesheet" href="/console-app/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="panel">
+        <header>
+          <p>Batch Video Generator</p>
+          <h1>一键批量生成视频</h1>
+        </header>
+
+        <div class="form">
+          <label>
+            <span>输入文件夹</span>
+            <div class="folder-row">
+              <input id="input-folder" value="/product/LED灯" />
+              <button type="button" data-action="choose-input">选择</button>
+            </div>
+            <input id="input-picker" type="file" webkitdirectory directory multiple hidden />
+          </label>
+
+          <label>
+            <span>输出文件夹</span>
+            <div class="folder-row">
+              <input id="output-folder" value="/integrated_runs/solar_led_ground_light_integrated/output/video" />
+              <button type="button" data-action="choose-output">选择</button>
+            </div>
+          </label>
+
+          <div class="actions">
+            <button class="primary" data-action="batch-run">开始生成</button>
+            <button data-action="stop-run">停止</button>
+          </div>
+        </div>
+
+        <div class="progress">
+          <div class="progress-info">
+            <strong id="progress-label">总进度</strong>
+            <span id="progress-percent">0%</span>
+          </div>
+          <div class="track">
+            <div id="progress-fill"></div>
+          </div>
+        </div>
+
+        <section class="jobs" id="jobs" aria-label="并行项目进度">
+          <div class="empty">正在读取 product 文件夹...</div>
+        </section>
+
+        <section class="scripts">
+          <div class="scripts-head">
+            <div>
+              <span>产品脚本</span>
+              <strong>选择产品，修改脚本并保存</strong>
+            </div>
+            <button type="button" data-action="continue-from-script">基于脚本继续生成</button>
+          </div>
+          <div class="script-tabs" id="script-tabs"></div>
+          <div id="script-editor" class="script-editor"></div>
+          <div class="script-actions">
+            <button type="button" class="primary" data-action="save-script">保存脚本</button>
+            <button type="button" data-action="reset-script">恢复原始脚本</button>
+            <span id="script-status">未选择产品</span>
+          </div>
+        </section>
+
+        <footer>
+          <span>输出视频</span>
+          <strong id="output-file">尚未生成</strong>
+        </footer>
+      </section>
+    </main>
+
+    <script src="/console-app/app.js"></script>
+  </body>
+</html>

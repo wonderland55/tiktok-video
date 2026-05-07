@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.env
+.venv/
+dist/
+build/
+
+# Generated media outputs
+integrated_runs/*/output/
+integrated_runs/*/source/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Local test runs
+integrated_runs/api_key_smoke/
+integrated_runs/missing_script_check/

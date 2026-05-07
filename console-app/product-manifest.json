@@ -1,0 +1,16 @@
+[
+  {
+    "name": "LED灯",
+    "path": "product/LED灯",
+    "fileCount": 8,
+    "runId": "solar_led_ground_light_integrated",
+    "scriptPath": "/integrated_runs/solar_led_ground_light_integrated/script/00_script_plan.json"
+  },
+  {
+    "name": "T8奶茶",
+    "path": "product/T8奶茶",
+    "fileCount": 0,
+    "runId": "t8_jasmine_integrated",
+    "scriptPath": "/integrated_runs/t8_jasmine_integrated/script/00_script_plan.json"
+  }
+]

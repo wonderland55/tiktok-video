@@ -1,0 +1,86 @@
+{
+  "product_id": "t8_jasmine_integrated",
+  "title": "T8 Jasmine Green Tea UGC ad",
+  "control_image_model": "gpt-image-2",
+  "first_frame_model": "gpt-image-2",
+  "video_model": "veo3.1",
+  "image_size": "2160x3840",
+  "voice_label": "Voiceover (Spanish, natural enthusiastic female voice)",
+  "final_video": "T8_Jasmine_Integrated_FINAL.mp4",
+  "product_references": [
+    "integrated_runs/t8_jasmine_integrated/source/jasmine_source_1800.jpg"
+  ],
+  "product_identity_rules": "STRICT PRODUCT CONSISTENCY RULES:\n- Treat the uploaded white-background product reference sheet as the only source of truth for the T8 jasmine green tea product.\n- Any cup, bottle, package, logo, lid, label, liquid color, ice, straw, printed text, or product close-up must match the product sheet exactly.\n- Preserve the T8 logo, visible flavor text, label layout, cup shape, lid style, drink color, ice visibility, and any readable typography shown in the product sheet.\n- Do not invent a new brand, new flavor, new label color, new logo, new cup shape, or new package text.\n- If the model holds the product and another product appears on a table, both must be the exact same T8 jasmine green tea product.\n- Cup real-world scale must remain consistent across all shots: a normal single-serving iced tea cup, approximately 16-18 cm tall with a 9-10 cm rim, held comfortably in one adult hand.\n- The cup must never look oversized, bucket-like, pitcher-sized, or larger than a normal boba/iced tea cup.\n- In hand, the cup height should be roughly from the model's lower face to upper chest at most, and the rim should be narrower than the model's face width.\n- Across hook, product show, and sip shots, preserve the same cup height, rim width, lid size, logo size, and label scale.\n- Avoid extreme wide-angle close-up distortion that makes the cup look giant.\n\nSTRICT CHARACTER CONSISTENCY RULES:\n- Treat the uploaded character reference card as the only source of truth for the presenter identity.\n- The woman must be the same person in every shot: same face shape, eyes, nose, smile, skin tone, hair length, hair part, hairstyle, age, and cream/light neutral outfit.\n- Do not change ethnicity, age, hairstyle, facial structure, body type, or outfit color across shots.\n- Do not generate a different model, different face, or different hairline.\n",
+  "product_reference_sheet": {
+    "filename": "00_product_reference_sheet.jpg",
+    "prompt": "Create ONE white-background ecommerce product reference sheet for T8 jasmine green tea. Use the uploaded product image as the strict source. The sheet must show: front hero view, slightly angled view, side/profile view, top/lid view, logo close-up, flavor/name text close-up, cup material/lid/straw detail, liquid color and ice detail, condensation/detail texture, and a scale/proportion guide. Preserve the T8 logo, label text, typography placement, cup/lid shape, drink color, and all visible brand/flavor marks exactly. If text is readable in the uploaded product, show it clearly in close-up detail panels. White or very light gray background only, no lifestyle scene, no hand, no face, no social UI, no watermark, no invented logos or fake text."
+  },
+  "integrated_reference": {
+    "filename": "00_integrated_reference.jpg",
+    "prompt": "Create ONE highly integrated horizontal 16:9 production control-board reference image for a T8 jasmine green tea UGC ad. The image must visibly embed the uploaded white-background product reference sheet as a product-lock panel on one side, with clean white margins and readable product/logo/detail panels. On the other side, show a relatable East Asian woman in her mid 20s in a warm minimal home setting holding the exact same T8 jasmine green tea product. The lifestyle product must match the product-lock panel exactly: same logo, visible flavor text, cup shape, lid, liquid color, ice, label layout, and proportions. The product-lock panel must remain visible inside the integrated reference, not hidden. Warm natural window light, authentic UGC feel, ultra-realistic. No decorative captions, no social UI, no watermark, no invented brand text. Use a horizontal 16:9 layout: product-lock panel on the left, lifestyle character/scene on the right, both clearly visible. Do not crop the product-lock panel. Also visibly include or follow the uploaded cup scale calibration reference so the lifestyle cup is normal single-serving size, not oversized."
+  },
+  "shots": [
+    {
+      "id": "shot_01_hook",
+      "filename": "shot_01_hook.jpg",
+      "voiceover": "Vale, este té verde de jazmín T8 lleva todo el verano viviendo en mi nevera y necesito que todo el mundo lo sepa.",
+      "first_frame_prompt": "Using the uploaded cup scale calibration reference for exact product size, using the uploaded character reference card, product reference sheet, and integrated reference as strict guides, create the corrected first frame for shot 01. The same woman holds the exact T8 jasmine green tea product at chest height, one normal single-serving cup held comfortably with one hand, logo and T8/Gourmet text visible. Friendly excited direct-to-camera UGC hook energy, warm home background, vertical 9:16, ultra-realistic. Product and character must match references exactly.",
+      "video_prompt": "She holds the normal-sized T8 jasmine green tea cup at chest height, logo facing forward, then leans in with excited friend-to-friend hook energy. The cup remains realistic single-serving size and does not grow or distort. Slight handheld UGC movement. 4 seconds. Keep character identity, product label, logo, lid, cup shape, and liquid color consistent."
+    },
+    {
+      "id": "shot_02_product_show",
+      "filename": "shot_02_product_show.jpg",
+      "voiceover": "Mira este color, tan claro y ligero. ¿Y el aroma a jazmín? En cuanto lo abres, te golpea de inmediato.",
+      "first_frame_prompt": "Using the uploaded cup scale calibration reference for exact product size, using the uploaded character reference card, product reference sheet, and integrated reference as strict guides, create the corrected first frame for shot 02. Medium close-up product show: the same woman holds the exact T8 jasmine green tea cup near chest level by the window, not too close to lens. T8 logo and Gourmet text visible, pale jasmine tea color and ice/condensation visible. Cup must be normal single-serving size relative to her hand and face, not giant and not bucket-like. Vertical 9:16, ultra-realistic.",
+      "video_prompt": "She gently tilts the normal-sized T8 jasmine tea cup near chest level so the tea color catches light, then brings it slightly toward her face to smell it. Logo remains visible. Avoid extreme close-up distortion. 5 seconds. Product identity and scale stay exact."
+    },
+    {
+      "id": "shot_03_first_sip",
+      "filename": "shot_03_first_sip.jpg",
+      "voiceover": "El primer sorbo: fresco, floral, nada dulce. Sabe a té de verdad, no a agua con azúcar.",
+      "first_frame_prompt": "Using the uploaded cup scale calibration reference for exact product size, using the uploaded character reference card, product reference sheet, and integrated reference as strict guides, create the corrected first frame for shot 03. The same woman takes a first sip from the exact T8 jasmine green tea product. The cup must be a realistic normal iced tea cup size relative to her hand and mouth, not oversized; logo/cup shape/lid remain readable. Warm indoor light, honest taste reaction, vertical 9:16, ultra-realistic.",
+      "video_prompt": "She takes a slow sip from the normal-sized T8 cup, pauses, then gives a small satisfied nod. Camera medium close-up. The cup scale stays realistic and consistent with previous shots. 5 seconds. Keep the T8 product visible and consistent."
+    },
+    {
+      "id": "shot_04_clean_benefits",
+      "filename": "shot_04_clean_benefits.jpg",
+      "voiceover": "Cero azúcar pesada, cero sabor artificial raro. Solo té verde, jazmín y una sensación súper limpia.",
+      "first_frame_prompt": "Using the uploaded cup scale calibration reference for exact product size, using the uploaded character reference card, product reference sheet, and integrated reference as strict guides, create first frame for shot 04. Same woman sits at a clean home table with the exact T8 jasmine green tea cup beside simple natural jasmine/tea visual cues, gesturing with fingers as if counting benefits. Product logo visible, cup normal size, same character face and outfit, warm daylight, vertical 9:16, ultra-realistic. No text overlays.",
+      "video_prompt": "She faces camera and counts clean benefits on her fingers while the T8 cup sits clearly on the table beside her. Camera medium shot, warm friend-to-friend explanation. 5 seconds. Product remains normal-sized and logo visible."
+    },
+    {
+      "id": "shot_05_lifestyle",
+      "filename": "shot_05_lifestyle.jpg",
+      "voiceover": "Lo cambié por mi café de la tarde y, honestamente, me deja con energía tranquila, sin bajón.",
+      "first_frame_prompt": "Using the uploaded cup scale calibration reference for exact product size, using the uploaded character reference card, product reference sheet, and integrated reference as strict guides, create first frame for shot 05. Same woman at a minimal home desk with laptop/notebook, exact T8 jasmine cup placed near her hand at realistic table scale, logo facing camera, relaxed afternoon lifestyle mood, same character identity and cream outfit, vertical 9:16, ultra-realistic.",
+      "video_prompt": "She works at the desk, reaches for the normal-sized T8 cup, takes a relaxed sip, and smiles with calm afternoon energy. Slight handheld UGC movement. 5 seconds. Product scale and character identity stay locked."
+    },
+    {
+      "id": "shot_06_recommend",
+      "filename": "shot_06_recommend.jpg",
+      "voiceover": "Si te gusta el té, esto te va a arruinar cualquier otro té embotellado. Te lo advierto.",
+      "first_frame_prompt": "Using the uploaded cup scale calibration reference for exact product size, using the uploaded character reference card, product reference sheet, and integrated reference as strict guides, create first frame for shot 06. Same woman looks directly into camera with a playful knowing smile, holding the exact T8 jasmine cup at chest height but not close to lens, logo readable, warm home background, same face/hair/outfit, vertical 9:16, ultra-realistic.",
+      "video_prompt": "She gives a playful warning directly to camera, lightly lifting the T8 cup once. Logo stays readable, cup stays normal size. 4 seconds. Keep authentic UGC recommendation energy."
+    },
+    {
+      "id": "shot_07_cta",
+      "filename": "shot_07_cta.jpg",
+      "voiceover": "El enlace está justo abajo. Pídelo antes de que se agote el sabor a jazmín, en serio.",
+      "first_frame_prompt": "Using the uploaded cup scale calibration reference for exact product size, using the uploaded character reference card, product reference sheet, and integrated reference as strict guides, create first frame for shot 07. Same woman smiles warmly, holding the exact T8 jasmine cup in one hand at chest height and pointing downward with the other hand for CTA. Product logo visible, normal cup scale, same character identity and outfit, clean warm home background, vertical 9:16, ultra-realistic. No text overlays.",
+      "video_prompt": "She smiles, holds the normal-sized T8 cup clearly, nods encouragingly, then points downward toward the link. Friendly urgency, not pushy. 4 seconds. No on-screen text, no watermark. Product and character remain consistent."
+    }
+  ],
+  "integrated_image_size": "1920x1080",
+  "cup_scale_reference": {
+    "filename": "00_cup_scale_reference.jpg",
+    "prompt": "Using the uploaded real T8 product reference sheet as the strict product source, create ONE white-background scale calibration reference image for the T8 jasmine green tea cup. Show the exact same T8 cup at realistic single-serving size in three scale panels: (1) held in one adult female hand at chest height, cup height about the distance from lower face to upper chest, rim narrower than face width; (2) placed next to an adult female hand on a table, cup height about 16-18 cm, normal boba/iced tea cup scale; (3) near an adult female face for scale, cup not larger than the lower half of the face plus neck area. Preserve exact cup shape, lid, ice, yellow liquid color, T8 logo and Gourmet text from the product reference. Do not make the cup giant, bucket-like, pitcher-like, or oversized. Clean white background, product-scale reference board, no lifestyle room scene, no social UI, no watermark."
+  },
+  "character_reference": {
+    "filename": "00_character_reference.jpg",
+    "prompt": "Using the uploaded integrated reference as the strict identity source, create ONE clean character reference card for the recurring UGC presenter. White or light gray studio background. Show the same East Asian woman consistently in three views: front portrait, three-quarter portrait, and medium upper-body view. Lock her identity: mid-20s, straight long black hair, natural center/soft side part, warm dark eyes, clear skin, soft friendly smile, natural makeup, slim build, cream cardigan or light neutral top. No product cup, no logo, no lifestyle room, no extra people. This card is for face identity and wardrobe consistency across later shots. Ultra-realistic photography, vertical 9:16."
+  },
+  "script_language": "Spanish",
+  "target_audience": "Young women who want a refreshing bottled/cup tea alternative for work-from-home afternoons, summer fridge drinks, and low-sugar daily refreshment.",
+  "hook_type": "反成分 hook / lifestyle recommendation",
+  "core_promise": "Fresh floral jasmine green tea taste, clean and light, less sweet than typical bottled drinks, easy everyday refreshment."
+}

@@ -1,0 +1,37 @@
+{
+  "product_id": "your_product_integrated",
+  "title": "Your product UGC ad",
+  "control_image_model": "gpt-image-2",
+  "first_frame_model": "gpt-image-2",
+  "video_model": "veo3.1",
+  "image_size": "2160x3840",
+  "voice_label": "Voiceover (natural female UGC voice)",
+  "final_video": "your_product_FINAL.mp4",
+  "product_references": [
+    "product/your_product/main.jpg"
+  ],
+  "product_reference_sheet": {
+    "filename": "00_product_reference_sheet.jpg",
+    "prompt": "Create ONE white-background ecommerce product reference sheet. Show front, back, side/profile, scale/proportion guide, material close-ups, seam details, functional details, and every visible logo/text/label/hangtag in close-up. If no logo/text exists in the uploaded references, do not invent any. No room scene, no lifestyle background, no watermark."
+  },
+  "integrated_reference": {
+    "filename": "00_integrated_reference.jpg",
+    "prompt": "Create ONE highly integrated vertical 9:16 ecommerce production reference image. It must lock one recurring character, the core scene, product appearance, product detail insets, lighting, palette, wardrobe, and UGC ad style. No captions, no readable brand text, no watermark, no UI."
+  },
+  "shots": [
+    {
+      "id": "shot_01_hook",
+      "filename": "shot_01_hook.jpg",
+      "voiceover": "Your hook line here.",
+      "first_frame_prompt": "Using the uploaded integrated reference as the strict character, product, scene, and lighting guide, create the first frame for shot 01...",
+      "video_prompt": "Animate this first frame into a short UGC hook clip. Describe action, camera movement, duration, and continuity requirements..."
+    },
+    {
+      "id": "shot_02_demo",
+      "filename": "shot_02_demo.jpg",
+      "voiceover": "Your product demo line here.",
+      "first_frame_prompt": "Using the uploaded integrated reference as strict guide, create the first frame for shot 02...",
+      "video_prompt": "Animate this first frame into a product demo clip..."
+    }
+  ]
+}

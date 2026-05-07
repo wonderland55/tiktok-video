@@ -1,0 +1,95 @@
+{
+  "product_id": "solar_led_ground_light_integrated",
+  "title": "Solar LED Ground Light UGC ad",
+  "control_image_model": "gpt-image-2",
+  "first_frame_model": "gpt-image-2",
+  "video_model": "veo3.1",
+  "image_size": "2160x3840",
+  "integrated_image_size": "3840x2160",
+  "voice_label": "Voiceover (English, natural practical female UGC voice)",
+  "final_video": "Solar_LED_Ground_Light_FINAL.mp4",
+  "product_references": [
+    "product/LED灯/16dc389f6c5c66fe49c8f2dca108b924.jpg"
+  ],
+  "usage_scene_references": [
+    "product/LED灯/c92fad8d407fbe984b4a84fb35988a4c.jpg",
+    "product/LED灯/cff93eb6e4e36c323b6a777ae4a77507.jpg",
+    "product/LED灯/2325431128ed81a1acf5c5ef2e57aa4e.jpg"
+  ],
+  "product_identity_rules": "STRICT PRODUCT CONSISTENCY RULES:\n- Treat the uploaded product image as the only source of truth for the solar LED ground light.\n- The product must remain a round in-ground solar garden light, not a wall light, lantern, string light, bulb, spotlight, or post lamp.\n- Preserve the circular silver brushed stainless-steel top ring, black circular solar panel center, 12 small warm LED squares around the panel, visible screw heads on the ring, black cone/ground spike, and compact low-profile shape.\n- Preserve the real proportions: approximately 115 mm top diameter and 135 mm total height with the ground spike. The lamp must look palm-sized, not dinner-plate sized and not tiny.\n- If showing the product installed outdoors, the round silver top should sit flush or slightly above soil/lawn/pavers with warm light glowing upward/outward. The spike can be implied below ground.\n- Do not invent logos, labels, buttons, wires, USB ports, switches, remote controls, color LEDs, decorative patterns, or fake text.\n- Feature claims must stay grounded in the provided product description: solar charging, light-control auto on/off, 12 warm LEDs, 6-8 hour runtime, ABS plus stainless steel, waterproof/weather-resistant outdoor use, no wiring, ground-stake installation.\n",
+  "product_reference_sheet": {
+    "filename": "00_product_reference_sheet.jpg",
+    "prompt": "Create ONE 4K white-background ecommerce product reference sheet for the exact solar LED ground light in the uploaded product image. Show: front angled view, top view, side profile with black ground spike, installed flush-in-ground view, underside/spike detail, brushed stainless steel ring close-up, black solar panel close-up, 12 warm LED squares close-up, screw-head detail, material texture, and a scale/proportion guide showing approximately 115 mm diameter and 135 mm height. Preserve the circular silver top ring, black central solar panel, 12 warm LEDs, screws, black cone spike, and compact palm-sized proportions exactly. No lifestyle scene, no people, no invented logo, no fake text, no watermark."
+  },
+  "cup_scale_reference": {
+    "filename": "00_scale_reference.jpg",
+    "prompt": "Using the uploaded product reference as strict source, create ONE white-background scale calibration reference for this solar LED ground light. Show three panels: (1) the light held in one adult hand to show palm-sized 115 mm diameter scale; (2) the light beside a garden trowel or hand on soil to show real outdoor scale; (3) the light installed flush in grass/pavers with only the round silver top visible. Keep the exact silver circular ring, black center solar panel, 12 warm LED squares, screws, and black ground spike. Do not make it oversized, plate-sized, tiny, or a different lamp type."
+  },
+  "integrated_reference": {
+    "filename": "00_integrated_reference.jpg",
+    "prompt": "Create ONE highly integrated horizontal 16:9 production control-board reference image for a solar LED ground light UGC ad. The image must visibly embed the uploaded white-background product reference sheet as a product-lock panel on one side, with readable product/detail panels. On the other side, show a relatable homeowner woman in a small garden/patio at dusk installing and admiring the exact same solar LED ground lights along a walkway. Use the uploaded usage-scene references only to understand realistic use cases: low round lights placed in grass, along stepping stones, beside rocks, beside a wall, and creating warm soft glow on nearby stone/wall/grass. Do not copy their exact composition, text, icons, labels, ad layout, props, or camera angle. The lifestyle product must match the product-lock panel exactly: round silver brushed steel top, black circular solar panel center, 12 warm LED squares, screw heads, low-profile in-ground form, black spike only visible when uninstalled. Show warm soft path lighting and an easy no-wire outdoor setup. Use the uploaded scale reference to keep each light palm-sized and realistic. No decorative captions, no social UI, no watermark, no invented brand text."
+  },
+  "character_reference": {
+    "filename": "00_character_reference.jpg",
+    "prompt": "Using the uploaded integrated reference as the strict identity source, create ONE clean character reference card for the recurring UGC presenter. White or light gray studio background. Show the same woman consistently in three views: front portrait, three-quarter portrait, and medium upper-body view. Lock her identity: late 20s to early 30s, friendly practical homeowner energy, natural makeup, casual outdoor outfit such as light sweater or utility jacket, neat hair, warm approachable smile. No product, no garden scene, no extra people. Ultra-realistic photography, vertical 9:16."
+  },
+  "master_reference": {
+    "filename": "00_master_reference.jpg",
+    "required": true
+  },
+  "script_language": "English",
+  "target_audience": "Homeowners, renters with patios, garden lovers, and outdoor decor buyers who want simple, low-cost, weather-resistant night lighting without wiring.",
+  "hook_type": "Stop hook / practical outdoor upgrade",
+  "core_promise": "A no-wiring solar ground light that charges during the day, turns on automatically at night, gives soft warm ambience, and lasts through outdoor weather.",
+  "shots": [
+    {
+      "id": "shot_01_hook",
+      "filename": "shot_01_hook.jpg",
+      "voiceover": "Stop leaving your garden completely dark at night. These solar ground lights fix it in minutes.",
+      "first_frame_prompt": "Using the uploaded product reference sheet, scale reference, character reference, and integrated reference as strict guides, create the first frame for shot 01. Same woman stands at a dim patio or garden walkway at dusk, holding one exact solar LED ground light in her hand near chest level. Product is palm-sized, round silver top visible, black solar panel center, 12 LED squares visible, no wires. Friendly direct-to-camera hook expression, vertical 9:16, ultra-realistic UGC frame.",
+      "video_prompt": "She holds up the palm-sized solar ground light, points toward the dark walkway behind her, then looks back to camera with a practical 'watch this' expression. Slight handheld UGC movement. Product shape, size, silver ring, black solar panel, LEDs, and screws remain consistent. 4 seconds."
+    },
+    {
+      "id": "shot_02_no_wiring_install",
+      "filename": "shot_02_no_wiring_install.jpg",
+      "voiceover": "No wiring, no electrician, no tools. You just push the stake into the ground and you're done.",
+      "first_frame_prompt": "Create first frame for shot 02 using all uploaded references. Close medium shot of the same woman kneeling beside a garden path, inserting the exact solar LED ground light spike into soil. The black spike and round silver top are visible, product remains 115 mm palm-sized, no cables or tools. Outdoor daylight or late afternoon setup moment, vertical 9:16, ultra-realistic.",
+      "video_prompt": "She presses the ground spike into soil beside the walkway in one simple motion, then taps the round silver top to show it is installed. No wires, no tools. Camera stays close enough to see the silver ring, black panel, LEDs, screws, and spike. 5 seconds."
+    },
+    {
+      "id": "shot_03_solar_auto_on",
+      "filename": "shot_03_solar_auto_on.jpg",
+      "voiceover": "It charges itself in the sun, then automatically turns on when it gets dark.",
+      "first_frame_prompt": "Create first frame for shot 03 using all uploaded references. Split-time style UGC frame or natural dusk transition setup: exact solar ground light installed in grass/pavers with sunlight touching the black solar panel, nearby second light beginning to glow warm as dusk falls. Product remains low-profile, round, silver, and palm-sized. No text overlays, vertical 9:16, ultra-realistic.",
+      "video_prompt": "Show a gentle time-shift feel from late sunlight to dusk: the installed solar ground light catches light on the solar panel, then the warm LEDs softly turn on as the scene darkens. Keep product scale and details accurate. 5 seconds."
+    },
+    {
+      "id": "shot_04_warm_led_ambience",
+      "filename": "shot_04_warm_led_ambience.jpg",
+      "voiceover": "The 12 warm LEDs are bright enough to guide the path, but soft enough that it still feels cozy.",
+      "first_frame_prompt": "Create first frame for shot 04 using all uploaded references. Low-angle evening view along a garden walkway with several exact solar LED ground lights installed at realistic spacing. Warm soft glow from 12 LEDs, not harsh spotlight. Product tops show silver rings and black centers, palm-sized relative to pavers/grass. Cozy outdoor ambience, vertical 9:16, ultra-realistic.",
+      "video_prompt": "Camera glides slowly along the walkway as the warm LED lights glow in sequence, revealing a cozy path. The lights remain low-profile round ground lights, not tall fixtures. Warm illumination is visible but not overexposed. 5 seconds."
+    },
+    {
+      "id": "shot_05_weather_durable",
+      "filename": "shot_05_weather_durable.jpg",
+      "voiceover": "They're made for outside: waterproof, weather-resistant, with ABS and stainless steel for daily wind and rain.",
+      "first_frame_prompt": "Create first frame for shot 05 using all uploaded references. Close-up of exact installed solar ground light after rain or light water droplets, silver brushed stainless ring and black solar panel visible, warm LEDs glowing. Garden soil or pavers around it, durable outdoor mood, no damage, no wires. Vertical 9:16, ultra-realistic macro product detail.",
+      "video_prompt": "A few water droplets bead on the silver ring and black solar panel while the warm LEDs continue glowing steadily. Camera slowly pushes in to show durable material and weather resistance. Product identity and 12 LED layout remain exact. 5 seconds."
+    },
+    {
+      "id": "shot_06_all_night_runtime",
+      "filename": "shot_06_all_night_runtime.jpg",
+      "voiceover": "A full charge gives you about six to eight hours of light, so the yard still looks good through the evening.",
+      "first_frame_prompt": "Create first frame for shot 06 using all uploaded references. Same patio/garden walkway later at night, multiple exact solar ground lights glowing warm along the path, same homeowner visible in background enjoying the patio. Lights are realistic palm-sized in-ground fixtures, not oversized discs. Vertical 9:16, ultra-realistic.",
+      "video_prompt": "Nighttime patio moment: the woman walks slowly along the softly lit path and smiles at the warm ambience. The lights remain steadily glowing, realistic brightness, consistent size and placement. 5 seconds."
+    },
+    {
+      "id": "shot_07_cta",
+      "filename": "shot_07_cta.jpg",
+      "voiceover": "If you want outdoor lighting that's easy, durable, and actually looks good, this is the one I'd get.",
+      "first_frame_prompt": "Create first frame for shot 07 using all uploaded references. Same woman smiles at camera on the warmly lit patio, holding one exact solar LED ground light in one hand while several installed lights glow behind her. Product front/top details visible, palm-sized scale, no wires, cozy outdoor night background. Friendly recommendation CTA energy, vertical 9:16, ultra-realistic. No text overlays.",
+      "video_prompt": "She gives a friendly recommendation to camera, lifts the product once, then gestures toward the glowing walkway behind her. After finishing the recommendation, she closes her mouth, holds a natural friendly smile, keeps still for an unhurried final beat, then fades smoothly to black. Slight handheld UGC motion, warm practical CTA mood. Product and character remain consistent. 4 seconds. No extra mouth opening after the line ends, no abrupt ending."
+    }
+  ]
+}
